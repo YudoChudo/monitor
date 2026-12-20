@@ -1,1 +1,200 @@
-
+{"timestamp": "2026-12-20T11:30:12.451479Z", "event_type": "alert", "src_ip": "91.219.236.166", "dest_ip": "192.168.1.109", "alert": {"signature": "ET POLICY Suspicious DNS", "severity": 3, "signature_id": 2859134}}
+{"timestamp": "2026-12-20T11:31:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.83", "dest_ip": "91.219.236.166", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T11:33:32.451479Z", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "192.168.1.183", "alert": {"signature": "ET POLICY Suspicious DNS", "severity": 2, "signature_id": 2290165}}
+{"timestamp": "2026-12-20T11:35:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.191", "dest_ip": "185.220.101.45", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T11:36:52.451479Z", "event_type": "alert", "src_ip": "103.75.190.11", "dest_ip": "192.168.1.225", "alert": {"signature": "ET MALWARE C2 Beacon", "severity": 1, "signature_id": 2082999}}
+{"timestamp": "2026-12-20T11:38:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.97", "dest_ip": "104.16.132.229", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T11:40:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.148", "dest_ip": "142.250.74.78", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T11:41:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.179", "dest_ip": "91.219.236.166", "flow": {"bytes_toserver": 8734, "bytes_toclient": 27947}}
+{"timestamp": "2026-12-20T11:43:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.15", "dest_ip": "91.219.236.166", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T11:45:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.199", "dest_ip": "45.83.64.12", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T11:46:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.224", "dest_ip": "198.98.51.189", "flow": {"bytes_toserver": 9493, "bytes_toclient": 15935}}
+{"timestamp": "2026-12-20T11:48:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.158", "dest_ip": "103.75.190.11", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T11:50:12.451479Z", "event_type": "flow", "src_ip": "192.168.1.207", "dest_ip": "185.220.101.45", "flow": {"bytes_toserver": 24252, "bytes_toclient": 11443}}
+{"timestamp": "2026-12-20T11:51:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.75", "dest_ip": "104.16.132.229", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T11:53:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.215", "dest_ip": "8.8.8.8", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T11:55:12.451479Z", "event_type": "alert", "src_ip": "103.75.190.11", "dest_ip": "192.168.1.226", "alert": {"signature": "ET POLICY Suspicious DNS", "severity": 1, "signature_id": 2496679}}
+{"timestamp": "2026-12-20T11:56:52.451479Z", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "192.168.1.47", "alert": {"signature": "ET TROJAN Backdoor", "severity": 1, "signature_id": 2857512}}
+{"timestamp": "2026-12-20T11:58:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.220", "dest_ip": "198.98.51.189", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T12:00:12.451479Z", "event_type": "flow", "src_ip": "192.168.1.102", "dest_ip": "103.75.190.11", "flow": {"bytes_toserver": 9263, "bytes_toclient": 28539}}
+{"timestamp": "2026-12-20T12:01:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.84", "dest_ip": "91.219.236.166", "flow": {"bytes_toserver": 32380, "bytes_toclient": 13617}}
+{"timestamp": "2026-12-20T12:03:32.451479Z", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "192.168.1.239", "alert": {"signature": "ET TROJAN Backdoor", "severity": 2, "signature_id": 2994842}}
+{"timestamp": "2026-12-20T12:05:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.30", "dest_ip": "1.1.1.1", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T12:06:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.14", "dest_ip": "8.8.8.8", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T12:08:32.451479Z", "event_type": "alert", "src_ip": "198.98.51.189", "dest_ip": "192.168.1.56", "alert": {"signature": "ET SCAN Nmap", "severity": 3, "signature_id": 2200895}}
+{"timestamp": "2026-12-20T12:10:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.242", "dest_ip": "1.1.1.1", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T12:11:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.223", "dest_ip": "103.75.190.11", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T12:13:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.176", "dest_ip": "198.98.51.189", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T12:15:12.451479Z", "event_type": "flow", "src_ip": "192.168.1.92", "dest_ip": "45.83.64.12", "flow": {"bytes_toserver": 27796, "bytes_toclient": 47060}}
+{"timestamp": "2026-12-20T12:16:52.451479Z", "event_type": "alert", "src_ip": "45.83.64.12", "dest_ip": "192.168.1.223", "alert": {"signature": "ET MALWARE C2 Beacon", "severity": 1, "signature_id": 2744815}}
+{"timestamp": "2026-12-20T12:18:32.451479Z", "event_type": "flow", "src_ip": "192.168.1.42", "dest_ip": "45.83.64.12", "flow": {"bytes_toserver": 31173, "bytes_toclient": 29036}}
+{"timestamp": "2026-12-20T12:20:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.102", "dest_ip": "1.1.1.1", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T12:21:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.90", "dest_ip": "91.219.236.166", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T12:23:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.148", "dest_ip": "104.16.132.229", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T12:25:12.451479Z", "event_type": "flow", "src_ip": "192.168.1.112", "dest_ip": "103.75.190.11", "flow": {"bytes_toserver": 46645, "bytes_toclient": 47972}}
+{"timestamp": "2026-12-20T12:26:52.451479Z", "event_type": "alert", "src_ip": "198.98.51.189", "dest_ip": "192.168.1.107", "alert": {"signature": "ET SCAN Nmap", "severity": 2, "signature_id": 2363860}}
+{"timestamp": "2026-12-20T12:28:32.451479Z", "event_type": "flow", "src_ip": "192.168.1.71", "dest_ip": "91.219.236.166", "flow": {"bytes_toserver": 10114, "bytes_toclient": 17926}}
+{"timestamp": "2026-12-20T12:30:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.26", "dest_ip": "1.1.1.1", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T12:31:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.253", "dest_ip": "45.83.64.12", "flow": {"bytes_toserver": 40323, "bytes_toclient": 3680}}
+{"timestamp": "2026-12-20T12:33:32.451479Z", "event_type": "alert", "src_ip": "45.83.64.12", "dest_ip": "192.168.1.220", "alert": {"signature": "ET TROJAN Backdoor", "severity": 2, "signature_id": 2020631}}
+{"timestamp": "2026-12-20T12:35:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.225", "dest_ip": "198.98.51.189", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T12:36:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.64", "dest_ip": "45.83.64.12", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T12:38:32.451479Z", "event_type": "alert", "src_ip": "45.83.64.12", "dest_ip": "192.168.1.129", "alert": {"signature": "ET POLICY Suspicious DNS", "severity": 2, "signature_id": 2375447}}
+{"timestamp": "2026-12-20T12:40:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.37", "dest_ip": "142.250.74.78", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T12:41:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.251", "dest_ip": "198.98.51.189", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T12:43:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.114", "dest_ip": "1.1.1.1", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T12:45:12.451479Z", "event_type": "alert", "src_ip": "103.75.190.11", "dest_ip": "192.168.1.165", "alert": {"signature": "ET POLICY Suspicious DNS", "severity": 3, "signature_id": 2640243}}
+{"timestamp": "2026-12-20T12:46:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.225", "dest_ip": "104.16.132.229", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T12:48:32.451479Z", "event_type": "flow", "src_ip": "192.168.1.34", "dest_ip": "45.83.64.12", "flow": {"bytes_toserver": 6649, "bytes_toclient": 35756}}
+{"timestamp": "2026-12-20T12:50:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.17", "dest_ip": "198.98.51.189", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T12:51:52.451479Z", "event_type": "alert", "src_ip": "198.98.51.189", "dest_ip": "192.168.1.23", "alert": {"signature": "ET POLICY Suspicious DNS", "severity": 1, "signature_id": 2476510}}
+{"timestamp": "2026-12-20T12:53:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.118", "dest_ip": "1.1.1.1", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T12:55:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.78", "dest_ip": "104.16.132.229", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T12:56:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.104", "dest_ip": "142.250.74.78", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T12:58:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.133", "dest_ip": "198.98.51.189", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T13:00:12.451479Z", "event_type": "flow", "src_ip": "192.168.1.100", "dest_ip": "185.220.101.45", "flow": {"bytes_toserver": 27236, "bytes_toclient": 28316}}
+{"timestamp": "2026-12-20T13:01:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.155", "dest_ip": "45.83.64.12", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T13:03:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.219", "dest_ip": "103.75.190.11", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T13:05:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.131", "dest_ip": "142.250.74.78", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T13:06:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.42", "dest_ip": "45.83.64.12", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T13:08:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.228", "dest_ip": "103.75.190.11", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T13:10:12.451479Z", "event_type": "alert", "src_ip": "103.75.190.11", "dest_ip": "192.168.1.195", "alert": {"signature": "ET POLICY Suspicious DNS", "severity": 3, "signature_id": 2920754}}
+{"timestamp": "2026-12-20T13:11:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.235", "dest_ip": "198.98.51.189", "flow": {"bytes_toserver": 45802, "bytes_toclient": 4340}}
+{"timestamp": "2026-12-20T13:13:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.193", "dest_ip": "185.220.101.45", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T13:15:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.26", "dest_ip": "198.98.51.189", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T13:16:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.156", "dest_ip": "142.250.74.78", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T13:18:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.160", "dest_ip": "103.75.190.11", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T13:20:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.102", "dest_ip": "103.75.190.11", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T13:21:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.25", "dest_ip": "8.8.8.8", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T13:23:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.128", "dest_ip": "142.250.74.78", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T13:25:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.103", "dest_ip": "1.1.1.1", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T13:26:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.211", "dest_ip": "104.16.132.229", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T13:28:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.30", "dest_ip": "8.8.8.8", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T13:30:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.162", "dest_ip": "103.75.190.11", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T13:31:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.95", "dest_ip": "198.98.51.189", "flow": {"bytes_toserver": 19874, "bytes_toclient": 21306}}
+{"timestamp": "2026-12-20T13:33:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.68", "dest_ip": "45.83.64.12", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T13:35:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.106", "dest_ip": "45.83.64.12", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T13:36:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.103", "dest_ip": "1.1.1.1", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T13:38:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.228", "dest_ip": "185.220.101.45", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T13:40:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.41", "dest_ip": "1.1.1.1", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T13:41:52.451479Z", "event_type": "alert", "src_ip": "198.98.51.189", "dest_ip": "192.168.1.110", "alert": {"signature": "ET POLICY Suspicious DNS", "severity": 2, "signature_id": 2028573}}
+{"timestamp": "2026-12-20T13:43:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.8", "dest_ip": "104.16.132.229", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T13:45:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.42", "dest_ip": "91.219.236.166", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T13:46:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.103", "dest_ip": "8.8.8.8", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T13:48:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.57", "dest_ip": "45.83.64.12", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T13:50:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.98", "dest_ip": "142.250.74.78", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T13:51:52.451479Z", "event_type": "alert", "src_ip": "198.98.51.189", "dest_ip": "192.168.1.63", "alert": {"signature": "ET MALWARE C2 Beacon", "severity": 1, "signature_id": 2715313}}
+{"timestamp": "2026-12-20T13:53:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.151", "dest_ip": "8.8.8.8", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T13:55:12.451479Z", "event_type": "alert", "src_ip": "45.83.64.12", "dest_ip": "192.168.1.238", "alert": {"signature": "ET SCAN Nmap", "severity": 1, "signature_id": 2556096}}
+{"timestamp": "2026-12-20T13:56:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.75", "dest_ip": "103.75.190.11", "flow": {"bytes_toserver": 40689, "bytes_toclient": 22314}}
+{"timestamp": "2026-12-20T13:58:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.149", "dest_ip": "104.16.132.229", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T14:00:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.214", "dest_ip": "104.16.132.229", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T14:01:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.246", "dest_ip": "8.8.8.8", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T14:03:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.5", "dest_ip": "104.16.132.229", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T14:05:12.451479Z", "event_type": "flow", "src_ip": "192.168.1.5", "dest_ip": "185.220.101.45", "flow": {"bytes_toserver": 8241, "bytes_toclient": 1932}}
+{"timestamp": "2026-12-20T14:06:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.150", "dest_ip": "103.75.190.11", "flow": {"bytes_toserver": 21468, "bytes_toclient": 29788}}
+{"timestamp": "2026-12-20T14:08:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.77", "dest_ip": "1.1.1.1", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T14:10:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.142", "dest_ip": "45.83.64.12", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T14:11:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.132", "dest_ip": "103.75.190.11", "flow": {"bytes_toserver": 6163, "bytes_toclient": 42118}}
+{"timestamp": "2026-12-20T14:13:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.86", "dest_ip": "198.98.51.189", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T14:15:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.36", "dest_ip": "8.8.8.8", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T14:16:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.112", "dest_ip": "104.16.132.229", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T14:18:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.207", "dest_ip": "1.1.1.1", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T14:20:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.19", "dest_ip": "185.220.101.45", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T14:21:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.113", "dest_ip": "91.219.236.166", "flow": {"bytes_toserver": 12775, "bytes_toclient": 45303}}
+{"timestamp": "2026-12-20T14:23:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.252", "dest_ip": "103.75.190.11", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T14:25:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.204", "dest_ip": "142.250.74.78", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T14:26:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.232", "dest_ip": "104.16.132.229", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T14:28:32.451479Z", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "192.168.1.197", "alert": {"signature": "ET MALWARE C2 Beacon", "severity": 1, "signature_id": 2767395}}
+{"timestamp": "2026-12-20T14:30:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.105", "dest_ip": "8.8.8.8", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T14:31:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.62", "dest_ip": "45.83.64.12", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T14:33:32.451479Z", "event_type": "alert", "src_ip": "198.98.51.189", "dest_ip": "192.168.1.21", "alert": {"signature": "ET MALWARE C2 Beacon", "severity": 1, "signature_id": 2134522}}
+{"timestamp": "2026-12-20T14:35:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.159", "dest_ip": "142.250.74.78", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T14:36:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.180", "dest_ip": "185.220.101.45", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T14:38:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.52", "dest_ip": "91.219.236.166", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T14:40:12.451479Z", "event_type": "alert", "src_ip": "103.75.190.11", "dest_ip": "192.168.1.183", "alert": {"signature": "ET SCAN Nmap", "severity": 2, "signature_id": 2998373}}
+{"timestamp": "2026-12-20T14:41:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.208", "dest_ip": "142.250.74.78", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T14:43:32.451479Z", "event_type": "flow", "src_ip": "192.168.1.252", "dest_ip": "198.98.51.189", "flow": {"bytes_toserver": 13378, "bytes_toclient": 6803}}
+{"timestamp": "2026-12-20T14:45:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.117", "dest_ip": "103.75.190.11", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T14:46:52.451479Z", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "192.168.1.235", "alert": {"signature": "ET TROJAN Backdoor", "severity": 2, "signature_id": 2554554}}
+{"timestamp": "2026-12-20T14:48:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.79", "dest_ip": "45.83.64.12", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T14:50:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.10", "dest_ip": "8.8.8.8", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T14:51:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.236", "dest_ip": "8.8.8.8", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T14:53:32.451479Z", "event_type": "flow", "src_ip": "192.168.1.159", "dest_ip": "185.220.101.45", "flow": {"bytes_toserver": 9536, "bytes_toclient": 37001}}
+{"timestamp": "2026-12-20T14:55:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.8", "dest_ip": "104.16.132.229", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T14:56:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.51", "dest_ip": "103.75.190.11", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T14:58:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.61", "dest_ip": "8.8.8.8", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T15:00:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.63", "dest_ip": "8.8.8.8", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T15:01:52.451479Z", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "192.168.1.154", "alert": {"signature": "ET POLICY Suspicious DNS", "severity": 3, "signature_id": 2761107}}
+{"timestamp": "2026-12-20T15:03:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.135", "dest_ip": "198.98.51.189", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T15:05:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.150", "dest_ip": "1.1.1.1", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T15:06:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.199", "dest_ip": "198.98.51.189", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T15:08:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.80", "dest_ip": "198.98.51.189", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T15:10:12.451479Z", "event_type": "flow", "src_ip": "192.168.1.161", "dest_ip": "91.219.236.166", "flow": {"bytes_toserver": 3175, "bytes_toclient": 12039}}
+{"timestamp": "2026-12-20T15:11:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.176", "dest_ip": "45.83.64.12", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T15:13:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.190", "dest_ip": "142.250.74.78", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T15:15:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.147", "dest_ip": "8.8.8.8", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T15:16:52.451479Z", "event_type": "alert", "src_ip": "198.98.51.189", "dest_ip": "192.168.1.9", "alert": {"signature": "ET SCAN Nmap", "severity": 2, "signature_id": 2880072}}
+{"timestamp": "2026-12-20T15:18:32.451479Z", "event_type": "flow", "src_ip": "192.168.1.178", "dest_ip": "185.220.101.45", "flow": {"bytes_toserver": 25314, "bytes_toclient": 23092}}
+{"timestamp": "2026-12-20T15:20:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.13", "dest_ip": "198.98.51.189", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T15:21:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.136", "dest_ip": "103.75.190.11", "flow": {"bytes_toserver": 13767, "bytes_toclient": 11662}}
+{"timestamp": "2026-12-20T15:23:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.29", "dest_ip": "185.220.101.45", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T15:25:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.204", "dest_ip": "1.1.1.1", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T15:26:52.451479Z", "event_type": "alert", "src_ip": "45.83.64.12", "dest_ip": "192.168.1.136", "alert": {"signature": "ET TROJAN Backdoor", "severity": 3, "signature_id": 2614808}}
+{"timestamp": "2026-12-20T15:28:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.155", "dest_ip": "142.250.74.78", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T15:30:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.181", "dest_ip": "185.220.101.45", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T15:31:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.136", "dest_ip": "142.250.74.78", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T15:33:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.113", "dest_ip": "45.83.64.12", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T15:35:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.44", "dest_ip": "142.250.74.78", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T15:36:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.6", "dest_ip": "142.250.74.78", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T15:38:32.451479Z", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "192.168.1.111", "alert": {"signature": "ET POLICY Suspicious DNS", "severity": 1, "signature_id": 2956076}}
+{"timestamp": "2026-12-20T15:40:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.133", "dest_ip": "8.8.8.8", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T15:41:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.216", "dest_ip": "8.8.8.8", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T15:43:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.124", "dest_ip": "142.250.74.78", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T15:45:12.451479Z", "event_type": "alert", "src_ip": "198.98.51.189", "dest_ip": "192.168.1.244", "alert": {"signature": "ET SCAN Nmap", "severity": 1, "signature_id": 2583960}}
+{"timestamp": "2026-12-20T15:46:52.451479Z", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "192.168.1.70", "alert": {"signature": "ET MALWARE C2 Beacon", "severity": 2, "signature_id": 2619722}}
+{"timestamp": "2026-12-20T15:48:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.197", "dest_ip": "103.75.190.11", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T15:50:12.451479Z", "event_type": "flow", "src_ip": "192.168.1.250", "dest_ip": "45.83.64.12", "flow": {"bytes_toserver": 27654, "bytes_toclient": 22401}}
+{"timestamp": "2026-12-20T15:51:52.451479Z", "event_type": "alert", "src_ip": "103.75.190.11", "dest_ip": "192.168.1.215", "alert": {"signature": "ET TROJAN Backdoor", "severity": 2, "signature_id": 2994142}}
+{"timestamp": "2026-12-20T15:53:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.163", "dest_ip": "45.83.64.12", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T15:55:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.86", "dest_ip": "198.98.51.189", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T15:56:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.237", "dest_ip": "45.83.64.12", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T15:58:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.68", "dest_ip": "185.220.101.45", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T16:00:12.451479Z", "event_type": "flow", "src_ip": "192.168.1.31", "dest_ip": "45.83.64.12", "flow": {"bytes_toserver": 6335, "bytes_toclient": 29864}}
+{"timestamp": "2026-12-20T16:01:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.173", "dest_ip": "91.219.236.166", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T16:03:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.3", "dest_ip": "198.98.51.189", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T16:05:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.132", "dest_ip": "185.220.101.45", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T16:06:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.240", "dest_ip": "8.8.8.8", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T16:08:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.87", "dest_ip": "198.98.51.189", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T16:10:12.451479Z", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "192.168.1.117", "alert": {"signature": "ET MALWARE C2 Beacon", "severity": 1, "signature_id": 2574328}}
+{"timestamp": "2026-12-20T16:11:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.175", "dest_ip": "185.220.101.45", "flow": {"bytes_toserver": 10664, "bytes_toclient": 43205}}
+{"timestamp": "2026-12-20T16:13:32.451479Z", "event_type": "flow", "src_ip": "192.168.1.117", "dest_ip": "185.220.101.45", "flow": {"bytes_toserver": 20334, "bytes_toclient": 22837}}
+{"timestamp": "2026-12-20T16:15:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.204", "dest_ip": "103.75.190.11", "dns": {"query": "update-check.xyz"}}
+{"timestamp": "2026-12-20T16:16:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.139", "dest_ip": "185.220.101.45", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T16:18:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.173", "dest_ip": "142.250.74.78", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T16:20:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.31", "dest_ip": "1.1.1.1", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T16:21:52.451479Z", "event_type": "alert", "src_ip": "103.75.190.11", "dest_ip": "192.168.1.37", "alert": {"signature": "ET SCAN Nmap", "severity": 1, "signature_id": 2355927}}
+{"timestamp": "2026-12-20T16:23:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.125", "dest_ip": "8.8.8.8", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T16:25:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.68", "dest_ip": "185.220.101.45", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T16:26:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.17", "dest_ip": "103.75.190.11", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T16:28:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.72", "dest_ip": "142.250.74.78", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T16:30:12.451479Z", "event_type": "flow", "src_ip": "192.168.1.171", "dest_ip": "185.220.101.45", "flow": {"bytes_toserver": 27728, "bytes_toclient": 7221}}
+{"timestamp": "2026-12-20T16:31:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.70", "dest_ip": "45.83.64.12", "flow": {"bytes_toserver": 37456, "bytes_toclient": 27618}}
+{"timestamp": "2026-12-20T16:33:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.59", "dest_ip": "198.98.51.189", "dns": {"query": "google.com"}}
+{"timestamp": "2026-12-20T16:35:12.451479Z", "event_type": "flow", "src_ip": "192.168.1.148", "dest_ip": "45.83.64.12", "flow": {"bytes_toserver": 23728, "bytes_toclient": 20829}}
+{"timestamp": "2026-12-20T16:36:52.451479Z", "event_type": "alert", "src_ip": "91.219.236.166", "dest_ip": "192.168.1.23", "alert": {"signature": "ET TROJAN Backdoor", "severity": 2, "signature_id": 2821729}}
+{"timestamp": "2026-12-20T16:38:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.58", "dest_ip": "103.75.190.11", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T16:40:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.207", "dest_ip": "104.16.132.229", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T16:41:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.173", "dest_ip": "45.83.64.12", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T16:43:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.204", "dest_ip": "1.1.1.1", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T16:45:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.83", "dest_ip": "1.1.1.1", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T16:46:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.4", "dest_ip": "8.8.8.8", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T16:48:32.451479Z", "event_type": "dns", "src_ip": "192.168.1.89", "dest_ip": "104.16.132.229", "dns": {"query": "login-secure.top"}}
+{"timestamp": "2026-12-20T16:50:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.211", "dest_ip": "8.8.8.8", "dns": {"query": "example.com"}}
+{"timestamp": "2026-12-20T16:51:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.217", "dest_ip": "1.1.1.1", "dns": {"query": "free-prize.win"}}
+{"timestamp": "2026-12-20T16:53:32.451479Z", "event_type": "flow", "src_ip": "192.168.1.16", "dest_ip": "45.83.64.12", "flow": {"bytes_toserver": 41460, "bytes_toclient": 39278}}
+{"timestamp": "2026-12-20T16:55:12.451479Z", "event_type": "flow", "src_ip": "192.168.1.248", "dest_ip": "198.98.51.189", "flow": {"bytes_toserver": 14671, "bytes_toclient": 15905}}
+{"timestamp": "2026-12-20T16:56:52.451479Z", "event_type": "flow", "src_ip": "192.168.1.49", "dest_ip": "45.83.64.12", "flow": {"bytes_toserver": 11174, "bytes_toclient": 34880}}
+{"timestamp": "2026-12-20T16:58:32.451479Z", "event_type": "alert", "src_ip": "198.98.51.189", "dest_ip": "192.168.1.118", "alert": {"signature": "ET SCAN Nmap", "severity": 1, "signature_id": 2054728}}
+{"timestamp": "2026-12-20T17:00:12.451479Z", "event_type": "dns", "src_ip": "192.168.1.90", "dest_ip": "142.250.74.78", "dns": {"query": "cdn.site.io"}}
+{"timestamp": "2026-12-20T17:01:52.451479Z", "event_type": "dns", "src_ip": "192.168.1.171", "dest_ip": "142.250.74.78", "dns": {"query": "update-check.xyz"}}
