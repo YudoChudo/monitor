@@ -20,7 +20,7 @@
 
 ```bash
 python threat_monitor.py
-
+```
 ## Структура проекта
 
 ```text
