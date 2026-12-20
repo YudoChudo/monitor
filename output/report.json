@@ -1,1 +1,829 @@
-
+{
+  "generated_at": "2026-12-20T17:30:15.577456",
+  "summary": {
+    "total_events": 200,
+    "total_alerts": 32,
+    "high_severity": 14,
+    "suspicious_ips": 5,
+    "dns_anomalies": 1,
+    "suspicious_tld_dns": 60,
+    "threats_total": 70,
+    "unique_targets": 9,
+    "blocked_count": 9
+  },
+  "blocked_targets_sim": [
+    "45.83.64.12",
+    "185.220.101.45",
+    "198.98.51.189",
+    "103.75.190.11",
+    "91.219.236.166",
+    "example.com",
+    "update-check.xyz",
+    "free-prize.win",
+    "login-secure.top"
+  ],
+  "threats": [
+    {
+      "ip": "45.83.64.12",
+      "type": "suspicious_ip",
+      "detail": "malicious=14",
+      "source": "mock"
+    },
+    {
+      "ip": "185.220.101.45",
+      "type": "suspicious_ip",
+      "detail": "malicious=12",
+      "source": "mock"
+    },
+    {
+      "ip": "198.98.51.189",
+      "type": "suspicious_ip",
+      "detail": "malicious=10",
+      "source": "mock"
+    },
+    {
+      "ip": "103.75.190.11",
+      "type": "suspicious_ip",
+      "detail": "malicious=9",
+      "source": "mock"
+    },
+    {
+      "ip": "91.219.236.166",
+      "type": "suspicious_ip",
+      "detail": "malicious=8",
+      "source": "mock"
+    },
+    {
+      "ip": "103.75.190.11",
+      "type": "high_severity_alert",
+      "detail": "ET MALWARE C2 Beacon; ET POLICY Suspicious DNS; ET SCAN Nmap",
+      "source": "suricata"
+    },
+    {
+      "ip": "185.220.101.45",
+      "type": "high_severity_alert",
+      "detail": "ET TROJAN Backdoor; ET MALWARE C2 Beacon; ET POLICY Suspicious DNS",
+      "source": "suricata"
+    },
+    {
+      "ip": "198.98.51.189",
+      "type": "high_severity_alert",
+      "detail": "ET POLICY Suspicious DNS; ET MALWARE C2 Beacon; ET SCAN Nmap",
+      "source": "suricata"
+    },
+    {
+      "ip": "45.83.64.12",
+      "type": "high_severity_alert",
+      "detail": "ET MALWARE C2 Beacon; ET SCAN Nmap",
+      "source": "suricata"
+    },
+    {
+      "ip": "example.com",
+      "type": "dns_anomaly",
+      "detail": "count=30",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=2; src=192.168.1.133",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=2; src=192.168.1.173",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.102",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.10",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.104",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.106",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.114",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.112",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.118",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.124",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.125",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.102",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.13",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.139",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.148",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.147",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.151",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.155",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.159",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.15",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.160",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.162",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.17",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.171",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.181",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.193",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.197",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.199",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.204",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.204",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.207",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.214",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.215",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.216",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.217",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.223",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.225",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.237",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.240",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.246",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.252",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.26",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.30",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.31",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.4",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.41",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.44",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.52",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.58",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.6",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.61",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.68",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.75",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.78",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.79",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.80",
+      "source": "suricata"
+    },
+    {
+      "ip": "free-prize.win",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.86",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.87",
+      "source": "suricata"
+    },
+    {
+      "ip": "login-secure.top",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.89",
+      "source": "suricata"
+    },
+    {
+      "ip": "update-check.xyz",
+      "type": "suspicious_tld",
+      "detail": "count=1; src=192.168.1.90",
+      "source": "suricata"
+    }
+  ],
+  "top_attacker_ips": [
+    {
+      "src_ip": "185.220.101.45",
+      "alerts": 9
+    },
+    {
+      "src_ip": "198.98.51.189",
+      "alerts": 9
+    },
+    {
+      "src_ip": "103.75.190.11",
+      "alerts": 7
+    },
+    {
+      "src_ip": "45.83.64.12",
+      "alerts": 5
+    },
+    {
+      "src_ip": "91.219.236.166",
+      "alerts": 2
+    }
+  ],
+  "top_suspicious_ip_by_vt": [
+    {
+      "ip": "45.83.64.12",
+      "malicious": 14,
+      "source": "mock"
+    },
+    {
+      "ip": "185.220.101.45",
+      "malicious": 12,
+      "source": "mock"
+    },
+    {
+      "ip": "198.98.51.189",
+      "malicious": 10,
+      "source": "mock"
+    },
+    {
+      "ip": "103.75.190.11",
+      "malicious": 9,
+      "source": "mock"
+    },
+    {
+      "ip": "91.219.236.166",
+      "malicious": 8,
+      "source": "mock"
+    },
+    {
+      "ip": "192.168.1.109",
+      "malicious": 2,
+      "source": "mock"
+    },
+    {
+      "ip": "8.8.8.8",
+      "malicious": 2,
+      "source": "mock"
+    },
+    {
+      "ip": "192.168.1.47",
+      "malicious": 2,
+      "source": "mock"
+    },
+    {
+      "ip": "192.168.1.239",
+      "malicious": 2,
+      "source": "mock"
+    },
+    {
+      "ip": "142.250.74.78",
+      "malicious": 2,
+      "source": "mock"
+    }
+  ],
+  "frequent_dns": [
+    {
+      "query": "example.com",
+      "count": 30
+    }
+  ],
+  "suspicious_tld_dns": [
+    {
+      "src_ip": "192.168.1.133",
+      "query": "update-check.xyz",
+      "count": 2
+    },
+    {
+      "src_ip": "192.168.1.173",
+      "query": "free-prize.win",
+      "count": 2
+    },
+    {
+      "src_ip": "192.168.1.102",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.10",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.104",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.106",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.114",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.112",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.118",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.124",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.125",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.102",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.13",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.139",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.148",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.147",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.151",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.155",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.159",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.15",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.160",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.162",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.17",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.171",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.181",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.193",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.197",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.199",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.204",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.204",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.207",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.214",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.215",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.216",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.217",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.223",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.225",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.237",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.240",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.246",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.252",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.26",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.30",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.31",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.4",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.41",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.44",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.52",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.58",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.6",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.61",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.68",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.75",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.78",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.79",
+      "query": "update-check.xyz",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.80",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.86",
+      "query": "free-prize.win",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.87",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.89",
+      "query": "login-secure.top",
+      "count": 1
+    },
+    {
+      "src_ip": "192.168.1.90",
+      "query": "update-check.xyz",
+      "count": 1
+    }
+  ]
+}

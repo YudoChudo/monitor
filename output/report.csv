@@ -1,0 +1,71 @@
+ip,type,detail,source
+45.83.64.12,suspicious_ip,malicious=14,mock
+185.220.101.45,suspicious_ip,malicious=12,mock
+198.98.51.189,suspicious_ip,malicious=10,mock
+103.75.190.11,suspicious_ip,malicious=9,mock
+91.219.236.166,suspicious_ip,malicious=8,mock
+103.75.190.11,high_severity_alert,ET MALWARE C2 Beacon; ET POLICY Suspicious DNS; ET SCAN Nmap,suricata
+185.220.101.45,high_severity_alert,ET TROJAN Backdoor; ET MALWARE C2 Beacon; ET POLICY Suspicious DNS,suricata
+198.98.51.189,high_severity_alert,ET POLICY Suspicious DNS; ET MALWARE C2 Beacon; ET SCAN Nmap,suricata
+45.83.64.12,high_severity_alert,ET MALWARE C2 Beacon; ET SCAN Nmap,suricata
+example.com,dns_anomaly,count=30,suricata
+update-check.xyz,suspicious_tld,count=2; src=192.168.1.133,suricata
+free-prize.win,suspicious_tld,count=2; src=192.168.1.173,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.102,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.10,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.104,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.106,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.114,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.112,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.118,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.124,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.125,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.102,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.13,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.139,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.148,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.147,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.151,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.155,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.159,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.15,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.160,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.162,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.17,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.171,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.181,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.193,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.197,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.199,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.204,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.204,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.207,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.214,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.215,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.216,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.217,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.223,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.225,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.237,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.240,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.246,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.252,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.26,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.30,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.31,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.4,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.41,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.44,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.52,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.58,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.6,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.61,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.68,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.75,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.78,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.79,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.80,suricata
+free-prize.win,suspicious_tld,count=1; src=192.168.1.86,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.87,suricata
+login-secure.top,suspicious_tld,count=1; src=192.168.1.89,suricata
+update-check.xyz,suspicious_tld,count=1; src=192.168.1.90,suricata
