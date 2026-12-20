@@ -20,3 +20,17 @@
 
 ```bash
 python threat_monitor.py
+
+## Структура проекта
+
+```text
+threat-monitor/
+├── threat_monitor.py          # основной скрипт: сбор → анализ → реагирование → отчёт
+├── README.md                  # описание проекта (этот файл)
+├── requirements.txt           # зависимости Python
+├── logs/
+│   └── eve.json               # синтетические логи Suricata (создаётся скриптом)
+└── output/
+    ├── report.json            # полный отчёт в JSON
+    ├── report.csv             # плоская таблица угроз
+    └── threats_chart.png      # график: топ-5 IP + распределение severity
