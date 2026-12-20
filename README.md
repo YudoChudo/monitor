@@ -1,13 +1,12 @@
 # Автоматизированный мониторинг и реагирование на угрозы
 
-Учебный проект на Python (Jupyter Notebook): собирает события из логов
+Учебный проект на Python: собирает события из логов
 Suricata и VirusTotal, анализирует угрозы, имитирует реагирование и
 сохраняет отчёт с графиком.
 
 ## Требования
 
 - Python 3.8+
-- Jupyter Notebook / JupyterLab
 - `pip install requests pandas matplotlib seaborn`
 
 ## Переменные окружения (опционально)
